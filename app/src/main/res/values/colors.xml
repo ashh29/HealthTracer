@@ -1,0 +1,11 @@
+<resources>
+    <color name="ht_primary">#0056B3</color>
+
+    <color name="ht_primary_dark">#003D80</color>
+
+    <color name="ht_secondary">#4FA3FF</color>
+
+    <color name="ht_white">#FFFFFF</color>
+    <color name="ht_bg_light">#F8FAFC</color>
+    <color name="ht_error_red">#DC3545</color>
+</resources>

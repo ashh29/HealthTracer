@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.HealthTracer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ht_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/ht_secondary</item>
+        <item name="android:statusBarColor">@color/ht_primary_dark</item>
+    </style>
+
+</resources>
